@@ -1,0 +1,241 @@
+record_id,period,model,school,gpa,sessions,years_in_program,completed_year
+1,Mar 2026,1-to-1,Middle,3.6,26,1,1
+2,Nov 2026,Peer,Middle,3.5,17,1,1
+3,Apr 2026,Peer,Elementary,2.7,19,4,0
+4,Jan 2026,1-to-1,Middle,3.2,9,1,0
+5,Jun 2025,Group,High school,4.0,12,1,1
+6,Jun 2026,Peer,High school,3.9,26,2,1
+7,May 2026,Group,Middle,2.7,27,3,1
+8,Jan 2026,Group,Middle,2.4,28,3,1
+9,Feb 2025,Tag team,Elementary,2.2,25,0,1
+10,Jun 2025,1-to-1,High school,2.5,25,1,0
+11,Jun 2025,Group,High school,2.2,18,1,1
+12,Oct 2026,Peer,Middle,3.6,13,3,1
+13,Oct 2026,Group,High school,3.6,34,3,1
+14,Feb 2025,Group,High school,2.4,29,4,1
+15,Jan 2026,Group,Middle,3.3,22,4,1
+16,May 2026,Group,Middle,2.6,26,0,1
+17,Nov 2026,Group,High school,2.1,27,2,1
+18,Mar 2025,Group,High school,3.7,24,4,1
+19,Dec 2026,Tag team,Elementary,3.3,25,4,1
+20,Nov 2025,1-to-1,High school,2.4,17,3,1
+21,Sep 2025,Peer,High school,3.8,36,3,1
+22,Jan 2026,Group,Middle,2.6,13,2,1
+23,Sep 2026,Group,High school,2.6,25,3,1
+24,Jul 2025,1-to-1,Elementary,2.7,25,1,1
+25,Dec 2026,Tag team,Elementary,1.8,22,4,1
+26,Feb 2025,1-to-1,Elementary,3.5,28,8,1
+27,Sep 2026,1-to-1,High school,2.8,27,0,1
+28,Apr 2026,Peer,Elementary,2.2,25,0,0
+29,Nov 2025,Tag team,Middle,2.9,9,5,1
+30,Dec 2025,Tag team,Middle,1.9,23,3,1
+31,Nov 2026,1-to-1,Middle,3.1,15,0,1
+32,Apr 2026,Group,High school,3.2,26,2,0
+33,Dec 2025,Group,Elementary,3.7,31,0,1
+34,Nov 2025,1-to-1,Middle,3.3,16,5,1
+35,Jul 2025,Peer,Middle,2.2,20,5,1
+36,Jun 2026,Tag team,Middle,2.7,28,3,1
+37,Jul 2025,Group,Elementary,3.8,15,4,1
+38,May 2026,1-to-1,High school,2.7,18,4,1
+39,Feb 2025,1-to-1,Elementary,2.8,26,6,1
+40,Oct 2025,1-to-1,High school,2.2,17,0,1
+41,Sep 2026,Peer,Elementary,2.7,26,3,1
+42,Aug 2026,1-to-1,High school,3.7,28,0,1
+43,Feb 2026,Group,High school,1.6,8,3,0
+44,Sep 2026,1-to-1,Elementary,2.3,24,0,0
+45,Nov 2026,Tag team,High school,3.5,12,4,1
+46,Dec 2025,1-to-1,High school,3.6,8,5,0
+47,Sep 2026,Group,High school,2.9,23,1,0
+48,Aug 2026,1-to-1,Middle,3.1,29,4,1
+49,Feb 2025,Group,Middle,1.9,25,2,1
+50,Oct 2025,Tag team,Middle,4.0,22,0,1
+51,May 2025,1-to-1,Middle,2.2,18,5,1
+52,Mar 2026,1-to-1,Middle,2.6,17,4,1
+53,Sep 2025,Group,High school,2.8,26,4,1
+54,Feb 2026,Tag team,Elementary,2.7,30,0,1
+55,Feb 2025,Group,High school,3.1,14,5,1
+56,Jul 2026,Peer,High school,1.6,35,2,1
+57,Dec 2025,Tag team,Elementary,3.5,18,4,1
+58,Jun 2026,Group,High school,3.5,27,0,1
+59,May 2025,1-to-1,High school,3.4,15,0,1
+60,Nov 2026,Group,High school,2.9,27,2,1
+61,Nov 2026,1-to-1,Middle,3.1,28,3,0
+62,Aug 2025,Group,High school,2.9,28,2,1
+63,Aug 2026,Peer,Middle,3.5,25,2,1
+64,Jun 2025,Group,High school,3.0,32,3,1
+65,Jan 2025,Tag team,Middle,2.9,24,2,1
+66,Feb 2025,Group,Middle,2.6,22,4,0
+67,Jul 2026,1-to-1,High school,2.4,19,4,1
+68,Aug 2026,Peer,Middle,2.5,37,1,1
+69,Jan 2025,1-to-1,High school,3.1,19,1,0
+70,Aug 2025,Tag team,Middle,2.9,22,3,1
+71,Jan 2026,Tag team,High school,3.0,12,0,0
+72,Nov 2025,Group,Elementary,2.7,40,0,1
+73,Sep 2025,Group,Middle,1.8,16,1,1
+74,Sep 2025,1-to-1,Middle,1.6,6,6,1
+75,May 2025,Peer,Elementary,3.6,16,2,1
+76,Feb 2026,Group,Middle,3.3,16,2,0
+77,Mar 2026,1-to-1,Middle,3.4,22,3,1
+78,Sep 2026,Peer,Elementary,1.7,28,4,1
+79,Jan 2026,1-to-1,High school,2.5,27,1,1
+80,Jul 2025,Group,High school,4.0,17,2,1
+81,Apr 2025,Group,Middle,2.6,16,1,1
+82,Jun 2026,1-to-1,High school,2.9,16,5,1
+83,Jan 2026,1-to-1,High school,2.4,26,3,1
+84,Nov 2026,Group,Middle,3.5,21,4,1
+85,Sep 2025,1-to-1,Elementary,2.7,33,5,1
+86,Oct 2026,Tag team,High school,3.2,14,2,0
+87,Aug 2026,Tag team,High school,3.2,25,4,1
+88,May 2025,1-to-1,Elementary,2.5,14,5,1
+89,Oct 2026,1-to-1,High school,3.3,24,1,1
+90,Aug 2025,1-to-1,High school,2.2,28,4,1
+91,Jul 2025,Peer,Elementary,2.0,6,3,0
+92,Oct 2026,1-to-1,High school,3.3,22,4,1
+93,Oct 2026,Group,Middle,2.6,23,3,0
+94,Apr 2026,Group,Middle,4.0,26,1,1
+95,Sep 2025,1-to-1,Elementary,2.8,14,2,0
+96,Apr 2025,1-to-1,High school,2.5,12,4,0
+97,May 2026,1-to-1,Middle,2.6,17,3,1
+98,Jan 2026,1-to-1,Middle,2.6,18,6,1
+99,Feb 2025,Tag team,Middle,2.3,33,1,1
+100,Nov 2026,1-to-1,Middle,3.0,30,3,1
+101,Jan 2025,Tag team,Middle,3.4,25,1,1
+102,May 2026,Tag team,Elementary,2.4,20,2,1
+103,Nov 2026,Group,High school,2.5,25,2,1
+104,Aug 2026,Peer,High school,2.4,28,5,1
+105,Apr 2025,Group,Middle,2.3,26,2,1
+106,Oct 2026,Tag team,High school,3.2,34,4,0
+107,Dec 2026,Group,Middle,3.0,21,3,0
+108,Jul 2026,Group,Middle,2.6,16,2,1
+109,Jun 2025,Tag team,High school,2.3,28,2,1
+110,Nov 2026,1-to-1,Elementary,2.9,11,2,1
+111,Apr 2025,1-to-1,High school,3.1,19,0,0
+112,Apr 2026,Group,High school,1.8,27,3,0
+113,Jan 2026,Group,Elementary,2.5,4,3,0
+114,Dec 2026,1-to-1,Elementary,2.7,22,3,1
+115,Jun 2026,Group,Middle,1.8,7,4,0
+116,Oct 2025,Tag team,High school,2.7,6,1,1
+117,Mar 2026,1-to-1,Middle,2.7,22,2,1
+118,Jun 2026,Group,High school,2.0,12,2,1
+119,Nov 2026,1-to-1,Elementary,3.2,23,1,1
+120,Apr 2025,1-to-1,Elementary,1.9,20,7,1
+121,Jan 2026,Peer,Elementary,2.8,26,2,1
+122,Nov 2026,Tag team,High school,2.1,15,4,0
+123,Dec 2026,1-to-1,High school,2.5,11,4,0
+124,Feb 2026,Group,Middle,2.4,16,4,0
+125,Mar 2026,Peer,High school,1.6,8,3,1
+126,Nov 2026,1-to-1,High school,2.5,20,6,1
+127,Apr 2026,Group,High school,2.5,27,1,1
+128,Dec 2025,Tag team,Middle,2.8,18,3,1
+129,Nov 2025,Peer,High school,2.4,35,1,0
+130,Jan 2026,1-to-1,Middle,3.3,19,0,1
+131,May 2026,Group,High school,3.8,27,0,1
+132,Feb 2026,Peer,High school,3.8,35,1,1
+133,Jul 2026,Tag team,Elementary,2.9,25,2,1
+134,Oct 2025,1-to-1,High school,3.2,18,2,1
+135,Feb 2025,Peer,Middle,2.9,20,2,1
+136,May 2026,Group,High school,3.0,20,2,0
+137,Feb 2026,Tag team,Elementary,2.7,21,3,1
+138,Sep 2025,1-to-1,High school,3.5,31,0,1
+139,Jan 2025,Group,Elementary,1.9,16,3,0
+140,Mar 2025,Tag team,Middle,3.1,29,5,1
+141,Feb 2025,1-to-1,High school,2.7,34,2,1
+142,Jul 2025,1-to-1,Middle,1.9,31,0,1
+143,Mar 2026,Group,High school,2.0,20,0,1
+144,Apr 2026,Group,Middle,3.8,8,5,1
+145,Oct 2026,1-to-1,Elementary,2.8,21,4,1
+146,Jan 2026,Group,Elementary,2.7,16,3,1
+147,Nov 2025,Tag team,High school,2.7,20,1,1
+148,Feb 2025,Group,High school,2.7,20,2,1
+149,Feb 2026,Tag team,Middle,3.2,30,1,1
+150,Apr 2025,Peer,Middle,2.4,6,1,0
+151,May 2025,Group,High school,4.0,14,0,1
+152,Jun 2026,Group,High school,3.3,25,0,1
+153,Nov 2025,1-to-1,Middle,3.0,40,4,1
+154,May 2025,Group,High school,2.6,25,2,1
+155,Oct 2026,1-to-1,Middle,2.1,3,1,0
+156,Jun 2025,Group,Middle,3.0,10,4,1
+157,Nov 2026,1-to-1,High school,2.7,5,0,0
+158,Nov 2025,Peer,High school,3.1,14,4,1
+159,Oct 2026,1-to-1,Elementary,2.9,15,5,1
+160,Jan 2025,Group,Elementary,3.7,35,1,1
+161,Jul 2025,Tag team,High school,4.0,14,2,1
+162,Jan 2026,1-to-1,High school,3.0,12,3,1
+163,Mar 2025,Group,Middle,2.8,18,1,1
+164,Nov 2026,1-to-1,Elementary,3.1,20,1,0
+165,Dec 2025,Group,High school,2.7,21,6,1
+166,Apr 2025,Tag team,High school,2.5,9,0,1
+167,Oct 2026,Group,Middle,3.1,2,3,1
+168,Dec 2026,1-to-1,High school,2.9,13,2,1
+169,Jan 2025,Group,Middle,1.9,13,4,1
+170,Jun 2025,1-to-1,Middle,2.2,27,5,1
+171,Jul 2025,1-to-1,Middle,2.6,25,2,1
+172,Sep 2026,Group,High school,2.3,27,1,1
+173,Sep 2025,1-to-1,Middle,1.7,19,2,1
+174,Oct 2025,Tag team,Elementary,3.5,28,0,1
+175,Jun 2026,Tag team,High school,2.7,26,3,1
+176,Jun 2025,1-to-1,High school,3.9,31,5,1
+177,Jul 2026,Peer,High school,2.7,27,4,1
+178,Feb 2025,1-to-1,High school,4.0,12,0,1
+179,Jan 2025,1-to-1,Middle,2.8,34,2,1
+180,Jul 2025,Group,High school,3.1,34,2,1
+181,Sep 2025,Group,Elementary,3.0,31,3,1
+182,Mar 2025,1-to-1,High school,2.6,26,2,1
+183,Aug 2026,Group,High school,2.7,24,2,1
+184,Mar 2026,Tag team,Middle,3.3,20,0,1
+185,Feb 2026,Tag team,Elementary,2.9,23,3,0
+186,Mar 2026,1-to-1,Middle,3.5,14,2,1
+187,Jul 2025,Tag team,High school,3.4,26,7,1
+188,Jul 2025,Tag team,Elementary,2.7,0,1,1
+189,Sep 2025,Group,Elementary,3.5,12,3,0
+190,Sep 2026,1-to-1,High school,1.7,28,2,1
+191,May 2025,Peer,Middle,2.2,18,3,1
+192,Jan 2026,Group,High school,2.9,22,2,1
+193,Dec 2026,Tag team,High school,3.6,20,2,0
+194,Jun 2026,1-to-1,High school,3.6,17,2,1
+195,Jul 2026,1-to-1,Middle,2.4,22,5,1
+196,Aug 2026,Tag team,High school,2.3,20,2,1
+197,Sep 2026,Group,Middle,2.9,17,1,1
+198,Mar 2025,Tag team,High school,2.8,16,3,1
+199,Aug 2026,Group,High school,1.9,32,2,0
+200,Jul 2025,Peer,High school,2.5,33,2,1
+201,Mar 2026,1-to-1,Elementary,3.3,16,3,1
+202,Jun 2025,Group,High school,3.6,18,0,0
+203,Aug 2025,1-to-1,Middle,2.8,0,2,0
+204,Nov 2026,Tag team,High school,3.2,40,4,1
+205,Jul 2025,Group,Elementary,3.4,23,2,1
+206,Sep 2026,1-to-1,Middle,2.4,12,7,1
+207,Jun 2026,Group,High school,3.5,29,3,1
+208,Apr 2025,Tag team,High school,4.0,17,2,0
+209,Oct 2026,Peer,Elementary,2.4,21,1,0
+210,Mar 2025,Tag team,Middle,3.8,25,0,1
+211,Aug 2025,Group,Middle,3.7,26,7,1
+212,Jun 2025,Tag team,Middle,2.6,24,3,1
+213,Mar 2026,1-to-1,Middle,2.2,33,0,1
+214,Feb 2025,1-to-1,Middle,3.2,20,4,1
+215,Mar 2026,Group,High school,1.7,24,3,1
+216,May 2025,Tag team,Middle,2.8,24,2,1
+217,Sep 2026,Group,Middle,3.1,12,3,1
+218,Oct 2026,1-to-1,High school,2.9,26,5,1
+219,Dec 2025,1-to-1,Elementary,1.9,10,2,0
+220,Sep 2025,Tag team,Middle,2.6,10,3,0
+221,Jun 2026,1-to-1,Middle,2.9,12,0,0
+222,Nov 2026,Peer,Middle,3.4,38,2,1
+223,Mar 2025,Peer,High school,3.2,21,4,1
+224,Sep 2025,Tag team,Middle,3.6,23,5,1
+225,Nov 2025,Tag team,Middle,2.7,17,2,1
+226,Feb 2025,1-to-1,Elementary,3.6,28,2,1
+227,Nov 2026,Group,Middle,2.8,16,2,1
+228,Nov 2026,Tag team,High school,3.5,38,2,1
+229,Jan 2025,Group,Elementary,2.6,25,7,1
+230,Oct 2026,Peer,Middle,3.2,17,3,0
+231,Nov 2025,Tag team,High school,2.5,17,5,0
+232,Dec 2026,Tag team,High school,1.6,21,1,0
+233,Jul 2026,1-to-1,Middle,3.4,16,0,1
+234,Dec 2026,Group,Middle,3.5,23,4,1
+235,Apr 2026,Tag team,Middle,2.6,25,2,1
+236,Dec 2026,Peer,High school,2.0,20,2,1
+237,Apr 2026,Peer,High school,2.5,16,3,1
+238,Aug 2025,Group,Elementary,1.9,17,3,0
+239,Aug 2025,Group,High school,3.1,40,2,1
+240,Apr 2025,1-to-1,Elementary,2.0,39,2,1
